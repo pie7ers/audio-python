@@ -41,7 +41,7 @@ in the root create a .env file and add the following variables
     MAIN_FILE_NAME=FILE_NAME
     MAIN_EXTENSION=mov
 
-    #IF USE_MAIN_FILE != 0
+    #IF USE_MAIN_FILE != 1
     #WP = whisperTranscription file
     #VC = videoConverter file
     FILE_NAME_WP=FILE_NAME
@@ -67,7 +67,7 @@ close pyenv
 
     deactivate
 
-## STEPS TO RUN THE PROJECT FIRS TIME
+## STEPS TO RUN THE PROJECT FIRST TIME
 
 these are the steps documenting how was created the project with extra info, is not necessary do them at least you want to do all manually
 
